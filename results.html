@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Results | Claude AI Mastery</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="scroll-progress"></div>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">Claude AI Mastery</a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="day1.html">Day 1</a>
+                <a href="day2.html">Day 2</a>
+                <a href="day3.html">Day 3</a>
+                <a href="final-exam.html">Final</a>
+                <a href="results.html" class="active">Results</a>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <div class="day-hero">
+        <div class="container">
+            <span class="section-label">Results</span>
+            <h1>Your Exam Results</h1>
+            <p>View all exam scores and status here</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="results-grid fade-in">
+            <!-- Day 1 Result -->
+            <div class="result-card" id="result-day1">
+                <h3>
+                    &#x1F4D6; Day 1: Mini Exam
+                    <span class="status" id="status-day1"></span>
+                </h3>
+                <div class="result-score" id="score-day1">—</div>
+                <div class="result-details" id="details-day1">Exam not taken yet</div>
+            </div>
+
+            <!-- Day 2 Result -->
+            <div class="result-card" id="result-day2">
+                <h3>
+                    &#x1F4DD; Day 2: Mini Exam
+                    <span class="status" id="status-day2"></span>
+                </h3>
+                <div class="result-score" id="score-day2">—</div>
+                <div class="result-details" id="details-day2">Exam not taken yet</div>
+            </div>
+
+            <!-- Final Exam Result -->
+            <div class="result-card" id="result-final" style="grid-column: 1 / -1;">
+                <h3>
+                    &#x1F3AF; Final Exam
+                    <span class="status" id="status-final"></span>
+                </h3>
+                <div class="result-score" id="score-final">—</div>
+                <div class="result-details" id="details-final">Exam not taken yet</div>
+            </div>
+        </div>
+
+        <!-- Total Score -->
+        <div class="results-total fade-in" id="total-section" style="display: none;">
+            <h2>Total Auto-graded Score</h2>
+            <div class="total-score" id="total-score">0</div>
+            <div class="total-label">Auto-graded marks (MCQ only)</div>
+        </div>
+
+        <div class="results-note fade-in" id="review-note" style="display: none;">
+            &#x1F4CB; Short answers, practical tasks, and final exam written sections will be graded after instructor review.
+        </div>
+
+        <!-- Reset Button -->
+        <div style="text-align: center; margin: 40px 0;">
+            <button class="btn btn-secondary btn-sm" onclick="resetAllData()">
+                &#x1F504; Clear All Data (Reset)
+            </button>
+        </div>
+
+        <!-- Back to Home -->
+        <div class="day-navigation">
+            <a href="index.html">&larr; Home Page</a>
+            <a href="day1.html">Start Again &rarr;</a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Claude AI Mastery in 3 Days. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            loadResults();
+        });
+
+        function loadResults() {
+            let totalAutoScore = 0;
+            let hasAnyExam = false;
+
+            // Day 1
+            const day1Submitted = Storage.get('exam_day1_submitted');
+            const day1Score = Storage.get('exam_day1_mcq_score');
+            const statusDay1 = document.getElementById('status-day1');
+            const scoreDay1 = document.getElementById('score-day1');
+            const detailsDay1 = document.getElementById('details-day1');
+
+            if (day1Submitted) {
+                hasAnyExam = true;
+                statusDay1.textContent = 'MCQ Graded';
+                statusDay1.className = 'status status-graded';
+                scoreDay1.textContent = (day1Score || 0) + ' / 10';
+                detailsDay1.textContent = 'MCQ: ' + (day1Score || 0) + '/5 (Auto-graded) | Short Answers: Awaiting Review';
+                totalAutoScore += (day1Score || 0);
+            } else {
+                statusDay1.textContent = 'Not Taken';
+                statusDay1.className = 'status status-not-taken';
+            }
+
+            // Day 2
+            const day2Submitted = Storage.get('exam_day2_submitted');
+            const statusDay2 = document.getElementById('status-day2');
+            const scoreDay2 = document.getElementById('score-day2');
+            const detailsDay2 = document.getElementById('details-day2');
+
+            if (day2Submitted) {
+                hasAnyExam = true;
+                statusDay2.textContent = 'Awaiting Review';
+                statusDay2.className = 'status status-pending';
+                scoreDay2.textContent = '— / 10';
+                detailsDay2.textContent = 'Practical tasks submitted. The instructor will review them.';
+            } else {
+                statusDay2.textContent = 'Not Taken';
+                statusDay2.className = 'status status-not-taken';
+            }
+
+            // Final
+            const finalSubmitted = Storage.get('exam_final_submitted');
+            const statusFinal = document.getElementById('status-final');
+            const scoreFinal = document.getElementById('score-final');
+            const detailsFinal = document.getElementById('details-final');
+
+            if (finalSubmitted) {
+                hasAnyExam = true;
+                statusFinal.textContent = 'Awaiting Review';
+                statusFinal.className = 'status status-pending';
+                scoreFinal.textContent = '— / 50';
+                detailsFinal.textContent = 'Section 1 (25), Section 2 (15), Section 3 (10) — Instructor will review.';
+            } else {
+                statusFinal.textContent = 'Not Taken';
+                statusFinal.className = 'status status-not-taken';
+            }
+
+            // Total
+            if (hasAnyExam) {
+                document.getElementById('total-section').style.display = 'block';
+                document.getElementById('total-score').textContent = totalAutoScore + ' / 70';
+                document.getElementById('review-note').style.display = 'block';
+            }
+        }
+
+        function resetAllData() {
+            if (confirm('Are you sure? All exam data will be deleted.')) {
+                const keys = [
+                    'exam_day1_mcq_score', 'exam_day1_submitted', 'exam_day1_answers',
+                    'exam_day2_submitted', 'exam_day2_answers',
+                    'exam_final_submitted', 'exam_final_answers',
+                    'timer_challenge-timer'
+                ];
+                keys.forEach(key => Storage.remove(key));
+                location.reload();
+            }
+        }
+    </script>
+</body>
+</html>

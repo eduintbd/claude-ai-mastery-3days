@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 1: Basics + Prompt Fundamentals | Claude AI Mastery</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="scroll-progress"></div>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">Claude AI Mastery</a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="day1.html" class="active">Day 1</a>
+                <a href="day2.html">Day 2</a>
+                <a href="day3.html">Day 3</a>
+                <a href="final-exam.html">Final</a>
+                <a href="results.html">Results</a>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Day Hero -->
+    <div class="day-hero">
+        <div class="container">
+            <span class="section-label">Day 1</span>
+            <h1>Basics + Prompt Fundamentals</h1>
+            <p>Learn what Claude AI is, how it works, and master the art of writing good prompts</p>
+            <div class="day-nav">
+                <a href="#lesson1">What is Claude AI?</a>
+                <a href="#lesson2">How Claude Works</a>
+                <a href="#lesson3">Prompt Basics</a>
+                <a href="#lesson4">Good vs Bad Prompts</a>
+                <a href="#lesson5">Tips & Tricks</a>
+                <a href="#lesson6">Getting Started</a>
+                <a href="#glossary">Glossary</a>
+                <a href="#exam">Exam</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <!-- Lesson 1: What is Claude AI? -->
+        <div class="lesson fade-in" id="lesson1">
+            <h2><span class="lesson-number">1</span> What is Claude AI?</h2>
+            <p>Claude AI is an advanced AI assistant built by <strong>Anthropic</strong>, a leading AI safety company founded in 2021. Claude is designed to be a helpful, harmless, and honest AI that can assist you with a wide range of tasks.</p>
+
+            <h3>What Can Claude Do?</h3>
+            <ul>
+                <li><strong>Write content</strong> — blogs, scripts, emails, ads, articles, social media posts</li>
+                <li><strong>Answer questions</strong> — intelligently and with detailed explanations</li>
+                <li><strong>Summarize documents</strong> — condense long texts into key points</li>
+                <li><strong>Brainstorm ideas</strong> — generate creative concepts and strategies</li>
+                <li><strong>Help with coding</strong> — write, debug, and explain code</li>
+                <li><strong>Business strategy</strong> — create plans, proposals, and marketing campaigns</li>
+                <li><strong>Study assistance</strong> — explain topics, create study guides, prepare for exams</li>
+                <li><strong>Translation</strong> — translate content between languages</li>
+                <li><strong>Data analysis</strong> — analyze information and present insights</li>
+            </ul>
+
+            <div class="key-point">
+                <p><strong>Key Point:</strong> Claude is designed to be helpful, harmless, and honest. This is called the "HHH" principle — it means Claude will try to help you, avoid causing harm, and always be truthful.</p>
+            </div>
+
+            <h3>Claude vs Other AI Tools</h3>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Feature</th>
+                            <th>Claude AI</th>
+                            <th>ChatGPT</th>
+                            <th>Google Gemini</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Built by</td>
+                            <td>Anthropic</td>
+                            <td>OpenAI</td>
+                            <td>Google</td>
+                        </tr>
+                        <tr>
+                            <td>Focus</td>
+                            <td>Safety + Helpfulness</td>
+                            <td>General purpose</td>
+                            <td>Search + AI</td>
+                        </tr>
+                        <tr>
+                            <td>Best for</td>
+                            <td>Long-form writing, analysis, coding</td>
+                            <td>Conversations, creative tasks</td>
+                            <td>Real-time info, Google integration</td>
+                        </tr>
+                        <tr>
+                            <td>Context window</td>
+                            <td>Very large (200K+ tokens)</td>
+                            <td>Large</td>
+                            <td>Large</td>
+                        </tr>
+                        <tr>
+                            <td>Writing quality</td>
+                            <td>Excellent</td>
+                            <td>Very good</td>
+                            <td>Good</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3>Where to Access Claude</h3>
+            <ul>
+                <li><strong>Web:</strong> Go to <strong>claude.ai</strong> and create a free account</li>
+                <li><strong>Mobile:</strong> Download the Claude app from App Store or Google Play</li>
+                <li><strong>API:</strong> Developers can integrate Claude into their own apps</li>
+            </ul>
+
+            <div class="key-point">
+                <p><strong>Important:</strong> Claude has a free tier that lets you send a limited number of messages per day. For heavy usage, Anthropic offers paid plans with higher limits.</p>
+            </div>
+        </div>
+
+        <!-- Lesson 2: How Claude Works -->
+        <div class="lesson fade-in" id="lesson2">
+            <h2><span class="lesson-number">2</span> How Claude Works (Simple Explanation)</h2>
+
+            <p>Understanding how Claude works will help you use it more effectively. Don't worry — you don't need to be a tech expert to understand this!</p>
+
+            <h3>The Basics</h3>
+            <ul>
+                <li>Claude is a <strong>Large Language Model (LLM)</strong> — a type of AI trained on massive amounts of text</li>
+                <li>It was trained on billions of pages of text from books, websites, articles, and more</li>
+                <li>You give it <strong>input (prompt)</strong> and it generates <strong>output (response)</strong></li>
+                <li>Think of it like a super-smart assistant that understands and generates human language</li>
+            </ul>
+
+            <h3>Simple Flow</h3>
+            <div class="flow-diagram">
+                You write a prompt &nbsp; &#x27A1;&#xFE0F; &nbsp; Claude processes it &nbsp; &#x27A1;&#xFE0F; &nbsp; Claude gives a response
+            </div>
+
+            <h3>Key Concepts You Should Know</h3>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Term</th>
+                            <th>What It Means</th>
+                            <th>Why It Matters</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Prompt</strong></td>
+                            <td>The text you type to Claude</td>
+                            <td>Better prompts = better results</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Response</strong></td>
+                            <td>What Claude generates back</td>
+                            <td>You can ask Claude to revise it</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Context Window</strong></td>
+                            <td>How much text Claude can "remember" in one conversation</td>
+                            <td>Claude can handle very long documents</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Token</strong></td>
+                            <td>A unit of text (roughly 1 word = 1 token)</td>
+                            <td>Longer conversations use more tokens</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Temperature</strong></td>
+                            <td>Controls how creative vs. focused Claude is</td>
+                            <td>Higher = more creative, Lower = more precise</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3>What Claude Can NOT Do</h3>
+            <p>It's important to understand Claude's limitations:</p>
+            <ul>
+                <li><strong>No real-time internet access</strong> — Claude cannot browse the web or get live data</li>
+                <li><strong>No memory between conversations</strong> — each new chat starts fresh</li>
+                <li><strong>Can make mistakes</strong> — always verify important information</li>
+                <li><strong>No image/video generation</strong> — Claude works with text (it can read images but not create them)</li>
+                <li><strong>Knowledge cutoff</strong> — Claude's training data has a cutoff date</li>
+            </ul>
+
+            <div class="key-point">
+                <p><strong>Pro Tip:</strong> Always double-check Claude's responses for factual accuracy, especially for dates, statistics, and specific claims. Claude is a tool to assist you, not replace your critical thinking!</p>
+            </div>
+        </div>
+
+        <!-- Lesson 3: Prompt Basics -->
+        <div class="lesson fade-in" id="lesson3">
+            <h2><span class="lesson-number">3</span> Prompt Basics (Very Important)</h2>
+            <p>A <strong>prompt</strong> is the instruction or question you give to Claude. This is the most important skill you'll learn in this course.</p>
+
+            <div class="key-point">
+                <p><strong>The better your prompt, the better your result.</strong> A vague prompt gives a vague answer. A specific prompt gives a specific, useful answer.</p>
+            </div>
+
+            <h3>The 5 Elements of a Good Prompt</h3>
+            <p>Every great prompt includes some or all of these 5 elements:</p>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Element</th>
+                            <th>Description</th>
+                            <th>Example</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Role</strong></td>
+                            <td>Who should Claude act as?</td>
+                            <td>"Act as a marketing expert"</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Task</strong></td>
+                            <td>What do you want Claude to do?</td>
+                            <td>"Write a Facebook post"</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Context</strong></td>
+                            <td>Background information</td>
+                            <td>"For a study abroad agency in Malaysia"</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Format</strong></td>
+                            <td>How should the output look?</td>
+                            <td>"In bullet points, under 150 words"</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Tone</strong></td>
+                            <td>What feeling should the text have?</td>
+                            <td>"Professional but friendly"</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3>Putting It All Together</h3>
+            <p>Here's how a prompt looks when you combine all 5 elements:</p>
+            <div class="prompt-template">
+                <div class="prompt-template-header">
+                    <span>Complete Prompt Example</span>
+                    <button class="copy-btn">Copy</button>
+                </div>
+                <pre>Act as a marketing expert (ROLE). Write a Facebook post (TASK)
+for a study abroad agency that helps Bangladeshi students
+get admitted to Malaysian universities (CONTEXT).
+Use bullet points and keep it under 150 words (FORMAT).
+The tone should be exciting and motivational (TONE).</pre>
+            </div>
+
+            <h3>How Each Element Improves Your Result</h3>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Without Element</th>
+                            <th>With Element</th>
+                            <th>Improvement</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>No role assigned</td>
+                            <td>"Act as a marketing expert"</td>
+                            <td>Claude writes like a professional, not a general chatbot</td>
+                        </tr>
+                        <tr>
+                            <td>"Write something"</td>
+                            <td>"Write a 100-word Facebook post"</td>
+                            <td>Claude knows exactly what to create</td>
+                        </tr>
+                        <tr>
+                            <td>No context given</td>
+                            <td>"For students aged 18-25 in Bangladesh"</td>
+                            <td>Content is tailored to the right audience</td>
+                        </tr>
+                        <tr>
+                            <td>No format specified</td>
+                            <td>"In bullet points, under 150 words"</td>
+                            <td>Output is structured and the right length</td>
+                        </tr>
+                        <tr>
+                            <td>No tone mentioned</td>
+                            <td>"Professional but friendly"</td>
+                            <td>The writing style matches your needs</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Lesson 4: Good vs Bad Prompts -->
+        <div class="lesson fade-in" id="lesson4">
+            <h2><span class="lesson-number">4</span> Good vs Bad Prompts (With Analysis)</h2>
+            <p>Let's look at real examples of bad prompts and how to fix them. Understanding <strong>why</strong> a prompt is bad is just as important as knowing what a good prompt looks like.</p>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Bad Prompt &#x274C;</th>
+                            <th>Good Prompt &#x2705;</th>
+                            <th>Why It's Better</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>"Write something"</td>
+                            <td>"Write a 100-word Facebook post about studying in Malaysia for Bangladeshi students"</td>
+                            <td>Specifies format, topic, length, and audience</td>
+                        </tr>
+                        <tr>
+                            <td>"Tell me about study"</td>
+                            <td>"Explain the top 5 benefits of studying abroad in Malaysia, written for students aged 18-25"</td>
+                            <td>Gives specific number, topic, and target audience</td>
+                        </tr>
+                        <tr>
+                            <td>"Make an ad"</td>
+                            <td>"Create a Facebook ad copy for an education consultancy that helps students get admitted to Malaysian universities. Tone: exciting and motivational. Include a call-to-action."</td>
+                            <td>Includes context, tone, platform, and required elements</td>
+                        </tr>
+                        <tr>
+                            <td>"Help me"</td>
+                            <td>"Help me write a professional email to a university admissions office requesting scholarship information"</td>
+                            <td>Specifies the type of email, recipient, and purpose</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3>The 5 Most Common Prompt Mistakes</h3>
+            <ol>
+                <li><strong>Being too vague</strong> — "Write something about education" gives you generic content</li>
+                <li><strong>Not specifying format</strong> — If you want bullet points, say so! Otherwise Claude picks the format</li>
+                <li><strong>Forgetting the audience</strong> — Content for teenagers is very different from content for CEOs</li>
+                <li><strong>No word/length limit</strong> — Without limits, Claude might write 1000 words when you needed 100</li>
+                <li><strong>Not giving examples</strong> — If you have a specific style in mind, show Claude an example</li>
+            </ol>
+
+            <div class="key-point">
+                <p><strong>Remember:</strong> You can always refine! If Claude's first response isn't perfect, tell it what to change. Say things like "Make it shorter", "Use a more casual tone", or "Add more specific examples".</p>
+            </div>
+        </div>
+
+        <!-- Lesson 5: Tips & Tricks -->
+        <div class="lesson fade-in" id="lesson5">
+            <h2><span class="lesson-number">5</span> Beginner Tips & Tricks</h2>
+
+            <h3>Tip 1: Start Simple, Then Refine</h3>
+            <p>You don't have to write the perfect prompt on your first try. Start with a basic request, see what Claude gives you, then refine:</p>
+            <div class="prompt-template">
+                <div class="prompt-template-header">
+                    <span>Refinement Example</span>
+                    <button class="copy-btn">Copy</button>
+                </div>
+                <pre>First: "Write a post about study abroad"
+Then: "Make it more specific to Malaysia"
+Then: "Add some statistics and make it 150 words"
+Then: "Change the tone to be more exciting"</pre>
+            </div>
+
+            <h3>Tip 2: Use "Act as..." to Get Expert Results</h3>
+            <p>Starting your prompt with "Act as [expert type]" dramatically improves the quality:</p>
+            <ul>
+                <li><strong>"Act as a copywriter"</strong> — for marketing content</li>
+                <li><strong>"Act as a teacher"</strong> — for educational explanations</li>
+                <li><strong>"Act as a consultant"</strong> — for business advice</li>
+                <li><strong>"Act as an editor"</strong> — for proofreading and improving text</li>
+            </ul>
+
+            <h3>Tip 3: Tell Claude What NOT to Do</h3>
+            <p>Sometimes it helps to specify what you don't want:</p>
+            <div class="prompt-template">
+                <div class="prompt-template-header">
+                    <span>Negative Instructions</span>
+                    <button class="copy-btn">Copy</button>
+                </div>
+                <pre>"Write a product description for an online course.
+Do NOT use overly salesy language.
+Do NOT make claims that can't be verified.
+Keep it honest and straightforward."</pre>
+            </div>
+
+            <h3>Tip 4: Ask for Multiple Options</h3>
+            <p>Instead of accepting the first answer, ask Claude for variations:</p>
+            <ul>
+                <li>"Give me 3 different versions of this tagline"</li>
+                <li>"Write this in 3 different tones: formal, casual, and humorous"</li>
+                <li>"Suggest 5 alternative headlines"</li>
+            </ul>
+
+            <h3>Tip 5: Use Claude as a Learning Partner</h3>
+            <p>Claude is not just for generating content — it's an excellent learning tool:</p>
+            <ul>
+                <li>"Explain [topic] like I'm a complete beginner"</li>
+                <li>"Give me a step-by-step guide to learn [skill]"</li>
+                <li>"Quiz me on [subject] with 10 questions"</li>
+                <li>"What are the most common mistakes beginners make in [field]?"</li>
+            </ul>
+
+            <div class="key-point">
+                <p><strong>Golden Rule:</strong> The more specific and detailed your prompt, the more useful Claude's response will be. Think of it like ordering food — "Give me food" gets you something random, but "Give me a medium pepperoni pizza with extra cheese" gets you exactly what you want!</p>
+            </div>
+        </div>
+
+        <!-- Lesson 6: Getting Started Walkthrough -->
+        <div class="lesson fade-in" id="lesson6">
+            <h2><span class="lesson-number">6</span> Getting Started: Your First Conversation with Claude</h2>
+            <p>Let's walk through your very first interaction with Claude AI, step by step. Follow along!</p>
+
+            <h3>Step 1: Go to Claude</h3>
+            <p>Open your browser and go to <strong>claude.ai</strong>. Create a free account if you don't have one already. You'll need an email address to sign up.</p>
+
+            <h3>Step 2: Write Your First Prompt</h3>
+            <p>Once you're in, you'll see a text box at the bottom. Let's start simple. Type this:</p>
+            <div class="prompt-template">
+                <div class="prompt-template-header">
+                    <span>Your First Prompt</span>
+                    <button class="copy-btn">Copy</button>
+                </div>
+                <pre>Hi Claude! I'm learning how to use AI for the first time.
+Can you explain what you are and what you can help me with?
+Keep it simple and under 100 words.</pre>
+            </div>
+
+            <h3>Step 3: See the Result</h3>
+            <p>Claude will respond with a clear, friendly explanation. Here's an example of what you might get:</p>
+            <div class="example-output">
+                <div class="example-output-header">
+                    <span>Example Claude Response</span>
+                </div>
+                <div class="output-content">
+                    <p>Hi there! I'm Claude, an AI assistant made by Anthropic. Think of me as a helpful writing and thinking partner. I can help you with:</p>
+                    <p><strong>Writing</strong> — emails, essays, posts, scripts<br>
+                    <strong>Research</strong> — explaining topics, summarizing info<br>
+                    <strong>Planning</strong> — brainstorming ideas, creating outlines<br>
+                    <strong>Learning</strong> — answering questions, quiz prep</p>
+                    <p>Just type what you need in plain language, and I'll do my best to help. The more specific you are, the better my response will be!</p>
+                </div>
+            </div>
+
+            <h3>Step 4: Try Refining</h3>
+            <p>Now try making it more specific. In the same conversation, type:</p>
+            <div class="prompt-template">
+                <div class="prompt-template-header">
+                    <span>Follow-up Prompt</span>
+                    <button class="copy-btn">Copy</button>
+                </div>
+                <pre>Now act as a marketing expert and write a 50-word Facebook post
+promoting study abroad in Malaysia. Target: students aged 18-25.
+Tone: exciting and motivational.</pre>
+            </div>
+
+            <h3>Step 5: See the Improved Result</h3>
+            <div class="example-output">
+                <div class="example-output-header">
+                    <span>Example Claude Response</span>
+                </div>
+                <div class="output-content">
+                    <p>&#x1F31F; Your future starts NOW! Malaysia is calling — world-class universities, affordable tuition, and an incredible multicultural experience await you.</p>
+                    <p>Join thousands of students already living their dream. &#x1F393;</p>
+                    <p>Don't wait — your journey to success begins with one click! &#x1F449; Apply today!</p>
+                    <p>#StudyInMalaysia #StudyAbroad #FutureLeaders</p>
+                </div>
+            </div>
+
+            <div class="key-point">
+                <p><strong>Notice the difference!</strong> The second prompt used all 5 elements (Role, Task, Context, Format, Tone) and the result was much more specific and useful. This is the power of good prompt engineering!</p>
+            </div>
+        </div>
+
+        <!-- Lesson 7: Glossary -->
+        <div class="lesson fade-in" id="glossary">
+            <h2><span class="lesson-number">7</span> AI Glossary — Key Terms to Know</h2>
+            <p>Here are the most important terms you'll encounter throughout this course and when working with AI:</p>
+            <div class="glossary-grid">
+                <div class="glossary-item">
+                    <dl>
+                        <dt>Artificial Intelligence (AI)</dt>
+                        <dd>Computer systems that can perform tasks that normally require human intelligence — like understanding language, making decisions, and creating content.</dd>
+                    </dl>
+                </div>
+                <div class="glossary-item">
+                    <dl>
+                        <dt>Large Language Model (LLM)</dt>
+                        <dd>A type of AI trained on massive amounts of text data. Claude, ChatGPT, and Gemini are all LLMs. They understand and generate human-like text.</dd>
+                    </dl>
+                </div>
+                <div class="glossary-item">
+                    <dl>
+                        <dt>Prompt</dt>
+                        <dd>The text instruction or question you give to an AI. Better prompts lead to better responses. This is the single most important skill in using AI.</dd>
+                    </dl>
+                </div>
+                <div class="glossary-item">
+                    <dl>
+                        <dt>Prompt Engineering</dt>
+                        <dd>The art and science of writing effective prompts to get the best possible results from AI. This entire course teaches prompt engineering!</dd>
+                    </dl>
+                </div>
+                <div class="glossary-item">
+                    <dl>
+                        <dt>Token</dt>
+                        <dd>A unit of text that AI processes. Roughly 1 word = 1 token. Longer conversations use more tokens, which may affect usage limits.</dd>
+                    </dl>
+                </div>
+                <div class="glossary-item">
+                    <dl>
+                        <dt>Context Window</dt>
+                        <dd>The amount of text an AI can "remember" in a single conversation. Claude has a very large context window (200K+ tokens), meaning it can handle long documents.</dd>
+                    </dl>
+                </div>
+                <div class="glossary-item">
+                    <dl>
+                        <dt>Hallucination</dt>
+                        <dd>When AI generates information that sounds correct but is actually made up or inaccurate. Always verify important facts from AI responses.</dd>
+                    </dl>
+                </div>
+                <div class="glossary-item">
+                    <dl>
+                        <dt>Few-Shot Prompting</dt>
+                        <dd>A technique where you provide examples in your prompt so the AI understands the style or format you want. You'll learn this in depth on Day 3.</dd>
+                    </dl>
+                </div>
+                <div class="glossary-item">
+                    <dl>
+                        <dt>Chain Prompting</dt>
+                        <dd>Breaking a complex task into a series of smaller prompts, where each step builds on the previous one. Covered in detail on Day 3.</dd>
+                    </dl>
+                </div>
+                <div class="glossary-item">
+                    <dl>
+                        <dt>Call-to-Action (CTA)</dt>
+                        <dd>A statement that tells the audience what to do next — like "Subscribe now", "Click the link", or "Apply today". Essential in marketing content.</dd>
+                    </dl>
+                </div>
+            </div>
+        </div>
+
+        <!-- Practice Tasks -->
+        <div class="practice-section fade-in" id="practice">
+            <h3>&#x1F4DD; Practice Tasks — Day 1</h3>
+            <div class="practice-task">
+                <h4>Task 1: Write a prompt to summarize this paragraph:</h4>
+                <blockquote>
+                    "Malaysia has become one of the top destinations for international students. With affordable tuition fees, world-class universities, and a multicultural environment, thousands of students from Bangladesh, India, and Africa choose Malaysia every year."
+                </blockquote>
+                <p><strong>Hint:</strong> Include a role, specify the output format (e.g., bullet points), set a word limit, and mention the target audience.</p>
+            </div>
+            <div class="practice-task">
+                <h4>Task 2: Generate a simple Facebook post promoting study in Malaysia.</h4>
+                <p>Use Claude AI to create a Facebook post that promotes studying in Malaysia.</p>
+                <p><strong>Hint:</strong> Use all 5 prompt elements (Role, Task, Context, Format, Tone) to write your prompt before generating the post.</p>
+            </div>
+            <div class="practice-task">
+                <h4>Task 3: Fix a bad prompt</h4>
+                <p>Take this bad prompt and make it great using the 5 elements you learned:</p>
+                <blockquote>"Write an email about university"</blockquote>
+                <p><strong>Hint:</strong> Ask yourself — Who is the email for? What university? What's the purpose? What tone? How long?</p>
+            </div>
+        </div>
+
+        <!-- Mini Exam -->
+        <div class="exam-section fade-in" id="exam">
+            <div class="exam-header">
+                <h2>&#x1F4DD; Mini Exam — Day 1</h2>
+                <p>Total Marks: 10 (MCQ: 5 + Short Answer: 5)</p>
+            </div>
+
+            <!-- Section A: MCQ -->
+            <div class="exam-subheading">Section A: MCQ (5 Marks)</div>
+
+            <!-- Q1 -->
+            <div class="mcq-question" data-correct="B" data-question="1">
+                <h4>1. What is a prompt?</h4>
+                <div class="mcq-options">
+                    <div class="mcq-option" onclick="selectOption(this, '1', 'A')">
+                        <input type="radio" name="q1" id="q1a" value="A">
+                        <label for="q1a">A) A type of AI software</label>
+                    </div>
+                    <div class="mcq-option" onclick="selectOption(this, '1', 'B')">
+                        <input type="radio" name="q1" id="q1b" value="B">
+                        <label for="q1b">B) An instruction or question given to AI</label>
+                    </div>
+                    <div class="mcq-option" onclick="selectOption(this, '1', 'C')">
+                        <input type="radio" name="q1" id="q1c" value="C">
+                        <label for="q1c">C) A programming language</label>
+                    </div>
+                    <div class="mcq-option" onclick="selectOption(this, '1', 'D')">
+                        <input type="radio" name="q1" id="q1d" value="D">
+                        <label for="q1d">D) A social media tool</label>
+                    </div>
+                </div>
+                <div class="mcq-feedback"></div>
+            </div>
+
+            <!-- Q2 -->
+            <div class="mcq-question" data-correct="B" data-question="2">
+                <h4>2. Which is a better prompt?</h4>
+                <div class="mcq-options">
+                    <div class="mcq-option" onclick="selectOption(this, '2', 'A')">
+                        <input type="radio" name="q2" id="q2a" value="A">
+                        <label for="q2a">A) "Write something"</label>
+                    </div>
+                    <div class="mcq-option" onclick="selectOption(this, '2', 'B')">
+                        <input type="radio" name="q2" id="q2b" value="B">
+                        <label for="q2b">B) "Write a 100-word Facebook post about studying in Malaysia"</label>
+                    </div>
+                </div>
+                <div class="mcq-feedback"></div>
+            </div>
+
+            <!-- Q3 -->
+            <div class="mcq-question" data-correct="C" data-question="3">
+                <h4>3. Claude AI is built by which company?</h4>
+                <div class="mcq-options">
+                    <div class="mcq-option" onclick="selectOption(this, '3', 'A')">
+                        <input type="radio" name="q3" id="q3a" value="A">
+                        <label for="q3a">A) Google</label>
+                    </div>
+                    <div class="mcq-option" onclick="selectOption(this, '3', 'B')">
+                        <input type="radio" name="q3" id="q3b" value="B">
+                        <label for="q3b">B) OpenAI</label>
+                    </div>
+                    <div class="mcq-option" onclick="selectOption(this, '3', 'C')">
+                        <input type="radio" name="q3" id="q3c" value="C">
+                        <label for="q3c">C) Anthropic</label>
+                    </div>
+                    <div class="mcq-option" onclick="selectOption(this, '3', 'D')">
+                        <input type="radio" name="q3" id="q3d" value="D">
+                        <label for="q3d">D) Microsoft</label>
+                    </div>
+                </div>
+                <div class="mcq-feedback"></div>
+            </div>
+
+            <!-- Q4 -->
+            <div class="mcq-question" data-correct="A" data-question="4">
+                <h4>4. What does LLM stand for?</h4>
+                <div class="mcq-options">
+                    <div class="mcq-option" onclick="selectOption(this, '4', 'A')">
+                        <input type="radio" name="q4" id="q4a" value="A">
+                        <label for="q4a">A) Large Language Model</label>
+                    </div>
+                    <div class="mcq-option" onclick="selectOption(this, '4', 'B')">
+                        <input type="radio" name="q4" id="q4b" value="B">
+                        <label for="q4b">B) Low Level Machine</label>
+                    </div>
+                    <div class="mcq-option" onclick="selectOption(this, '4', 'C')">
+                        <input type="radio" name="q4" id="q4c" value="C">
+                        <label for="q4c">C) Language Learning Method</label>
+                    </div>
+                    <div class="mcq-option" onclick="selectOption(this, '4', 'D')">
+                        <input type="radio" name="q4" id="q4d" value="D">
+                        <label for="q4d">D) Long List Manager</label>
+                    </div>
+                </div>
+                <div class="mcq-feedback"></div>
+            </div>
+
+            <!-- Q5 -->
+            <div class="mcq-question" data-correct="B" data-question="5">
+                <h4>5. Which element is NOT part of a good prompt?</h4>
+                <div class="mcq-options">
+                    <div class="mcq-option" onclick="selectOption(this, '5', 'A')">
+                        <input type="radio" name="q5" id="q5a" value="A">
+                        <label for="q5a">A) Role</label>
+                    </div>
+                    <div class="mcq-option" onclick="selectOption(this, '5', 'B')">
+                        <input type="radio" name="q5" id="q5b" value="B">
+                        <label for="q5b">B) Password</label>
+                    </div>
+                    <div class="mcq-option" onclick="selectOption(this, '5', 'C')">
+                        <input type="radio" name="q5" id="q5c" value="C">
+                        <label for="q5c">C) Context</label>
+                    </div>
+                    <div class="mcq-option" onclick="selectOption(this, '5', 'D')">
+                        <input type="radio" name="q5" id="q5d" value="D">
+                        <label for="q5d">D) Tone</label>
+                    </div>
+                </div>
+                <div class="mcq-feedback"></div>
+            </div>
+
+            <!-- Section B: Short Answer -->
+            <div class="exam-subheading">Section B: Short Answer (5 Marks)</div>
+
+            <div class="text-question" data-question="6">
+                <h4>6. What is Claude AI? (2 Marks)</h4>
+                <div class="marks">Marks: 2</div>
+                <textarea id="short-q6" placeholder="Write your answer here..."></textarea>
+                <div class="model-answer" id="model-q6">
+                    <h5>&#x2705; Sample Answer:</h5>
+                    <p>Claude AI is an advanced AI assistant built by Anthropic that can write content, answer questions, summarize documents, and help with various tasks. It is designed to be helpful, harmless, and honest.</p>
+                </div>
+            </div>
+
+            <div class="text-question" data-question="7">
+                <h4>7. Fix this bad prompt and make it good: "Tell me about study" (3 Marks)</h4>
+                <div class="marks">Marks: 3</div>
+                <textarea id="short-q7" placeholder="Write your answer here..."></textarea>
+                <div class="model-answer" id="model-q7">
+                    <h5>&#x2705; Sample Answer:</h5>
+                    <p>"Explain the top 5 benefits of studying abroad in Malaysia for Bangladeshi students aged 18-25. Write in a friendly tone using bullet points."</p>
+                </div>
+            </div>
+
+            <!-- Score Display -->
+            <div class="score-display" id="day1-score">
+                <div class="score-number" id="day1-score-number">0/5</div>
+                <div class="score-label">MCQ Score (Auto-graded)</div>
+                <p style="color: var(--text-secondary); margin-top: 8px; font-size: 0.9rem;">Short answers are awaiting instructor review</p>
+            </div>
+
+            <!-- Submit Button -->
+            <div class="exam-submit">
+                <button class="btn btn-primary btn-lg" id="submit-day1" onclick="submitDay1Exam()">
+                    Submit Exam &#x2714;
+                </button>
+            </div>
+        </div>
+
+        <!-- Navigation -->
+        <div class="day-navigation">
+            <a href="index.html">&larr; Home Page</a>
+            <a href="day2.html">Next: Day 2 &rarr;</a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Claude AI Mastery in 3 Days. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="autosave-indicator" id="autosave">&#x1F4BE; Auto-saved</div>
+
+    <script src="js/main.js"></script>
+    <script src="js/exam.js"></script>
+</body>
+</html>

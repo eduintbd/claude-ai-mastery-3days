@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 3: Pro Level | Claude AI Mastery</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="scroll-progress"></div>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">Claude AI Mastery</a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="day1.html">Day 1</a>
+                <a href="day2.html">Day 2</a>
+                <a href="day3.html" class="active">Day 3</a>
+                <a href="final-exam.html">Final</a>
+                <a href="results.html">Results</a>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Day Hero -->
+    <div class="day-hero">
+        <div class="container">
+            <span class="section-label">Day 3</span>
+            <h1>Pro Level + Final Exam</h1>
+            <p>Learn advanced Prompt Engineering techniques and get ready for the Final Exam</p>
+            <div class="day-nav">
+                <a href="#lesson1">Prompt Tricks</a>
+                <a href="#lesson2">Role-Based Prompting</a>
+                <a href="#lesson3">Automation</a>
+                <a href="#lesson4">Templates</a>
+                <a href="#lesson5">Case Studies</a>
+                <a href="#lesson6">Resources</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <!-- Lesson 1: Prompt Engineering Tricks -->
+        <div class="lesson fade-in" id="lesson1">
+            <h2><span class="lesson-number">1</span> Prompt Engineering Tricks</h2>
+            <p>Now that you know the basics, let's level up. These 4 advanced techniques will make your prompts significantly more powerful and give you much better results from Claude.</p>
+
+            <h3>Trick 1: Chain Prompting</h3>
+            <p><strong>What is it?</strong> Instead of asking Claude to do everything in one prompt, break complex tasks into a series of smaller steps. Each step builds on the previous one.</p>
+            <p><strong>When to use it:</strong> When your task is complex and has multiple parts (research + analysis + writing).</p>
+            <div class="prompt-template">
+                <div class="prompt-template-header">
+                    <span>Chain Prompting Example</span>
+                    <button class="copy-btn">Copy</button>
+                </div>
+                <pre>Step 1: "Research the top 5 universities in Malaysia for computer science"
+Step 2: "Now compare their tuition fees in a table"
+Step 3: "Write a recommendation for a Bangladeshi student based on this data"</pre>
+            </div>
+            <div class="key-point">
+                <p><strong>Why it works:</strong> Breaking tasks into steps gives Claude more focus. Instead of juggling research, comparison, AND recommendation in one go, it can give each step full attention — resulting in higher quality output.</p>
+            </div>
+
+            <p><strong>More chain prompting examples:</strong></p>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr><th>Task</th><th>Chain Steps</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Write a business proposal</td>
+                            <td>1. Research the industry &rarr; 2. Identify target market &rarr; 3. Draft proposal &rarr; 4. Add financials</td>
+                        </tr>
+                        <tr>
+                            <td>Create a marketing campaign</td>
+                            <td>1. Define target audience &rarr; 2. Create taglines &rarr; 3. Write ad copy &rarr; 4. Plan social media posts</td>
+                        </tr>
+                        <tr>
+                            <td>Prepare for a job interview</td>
+                            <td>1. Research the company &rarr; 2. List common questions &rarr; 3. Draft answers &rarr; 4. Practice scenarios</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3>Trick 2: Few-Shot Prompting</h3>
+            <p><strong>What is it?</strong> Give Claude examples of what you want before asking it to generate new content. This teaches Claude your preferred style, format, or tone.</p>
+            <p><strong>When to use it:</strong> When you have a specific style or format in mind and want Claude to match it exactly.</p>
+            <div class="prompt-template">
+                <div class="prompt-template-header">
+                    <span>Few-Shot Example</span>
+                    <button class="copy-btn">Copy</button>
+                </div>
+                <pre>Write social media captions like these examples:
+
+Example 1: "Your dream university is just one click away! Apply now."
+Example 2: "Study smart. Study abroad. Start your journey today."
+
+Now write 5 more in the same style for a study in Malaysia campaign.</pre>
+            </div>
+
+            <p><strong>Advanced few-shot technique:</strong> You can also show Claude examples of input-output pairs:</p>
+            <div class="prompt-template">
+                <div class="prompt-template-header">
+                    <span>Input-Output Few-Shot</span>
+                    <button class="copy-btn">Copy</button>
+                </div>
+                <pre>Convert these informal sentences to professional language:
+
+Input: "Hey, wanna know about our courses?"
+Output: "We'd love to share information about our academic programs with you."
+
+Input: "Our uni is super cheap compared to others"
+Output: "Our university offers competitive tuition rates that provide exceptional value."
+
+Now convert this:
+Input: "Just hit us up if you need help with applying"</pre>
+            </div>
+
+            <div class="key-point">
+                <p><strong>Pro Tip:</strong> The more examples you give, the better Claude understands your style. 2-3 examples is usually enough, but for very specific styles, use 4-5.</p>
+            </div>
+
+            <h3>Trick 3: Constraint Prompting</h3>
+            <p><strong>What is it?</strong> Set specific rules, limits, and boundaries for Claude's output. This gives you more control over what you get.</p>
+            <p><strong>When to use it:</strong> When you need output that fits specific requirements (word count, format, content rules).</p>
+            <div class="prompt-template">
+                <div class="prompt-template-header">
+                    <span>Constraint Example</span>
+                    <button class="copy-btn">Copy</button>
+                </div>
+                <pre>Write a Facebook ad. Rules:
+- Maximum 50 words
+- Must include one emoji
+- Must end with a question
+- Target: Students aged 18-25
+- Do NOT use the word "best"
+- Must mention a specific country</pre>
+            </div>
+
+            <p><strong>Types of constraints you can set:</strong></p>
+            <ul>
+                <li><strong>Length</strong> — "Under 100 words", "Exactly 3 paragraphs", "5 bullet points"</li>
+                <li><strong>Content rules</strong> — "Must include a statistic", "Do NOT mention competitors"</li>
+                <li><strong>Format</strong> — "Use a numbered list", "Write in table format", "Include headers"</li>
+                <li><strong>Language</strong> — "Use simple English", "Avoid jargon", "Reading level: Grade 8"</li>
+                <li><strong>Style</strong> — "No cliches", "Write like a news reporter", "Conversational style"</li>
+            </ul>
+
+            <h3>Trick 4: Iterative Refinement</h3>
+            <p><strong>What is it?</strong> Start with a basic prompt, then progressively improve the output through follow-up instructions. This is like sculpting — you start with a rough shape and refine it.</p>
+            <p><strong>When to use it:</strong> When you're not sure exactly what you want, or when you want to explore different options before settling on the final version.</p>
+            <div class="prompt-template">
+                <div class="prompt-template-header">
+                    <span>Iterative Example</span>
+                    <button class="copy-btn">Copy</button>
+                </div>
+                <pre>Prompt 1: "Write a tagline for a study abroad company"
+Prompt 2: "Make it shorter and more emotional"
+Prompt 3: "Now give me 5 variations"
+Prompt 4: "Combine the best parts of variation 2 and 4"
+Prompt 5: "Translate the final version into 3 different tones: exciting, professional, and casual"</pre>
+            </div>
+
+            <p><strong>Useful refinement phrases:</strong></p>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr><th>What You Want</th><th>What to Say</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Shorter output</td><td>"Make this more concise" / "Cut this down to 50 words"</td></tr>
+                        <tr><td>More detail</td><td>"Expand on point 3" / "Add more examples"</td></tr>
+                        <tr><td>Different tone</td><td>"Rewrite in a more casual tone" / "Make it more professional"</td></tr>
+                        <tr><td>Better structure</td><td>"Reorganize with clear headers" / "Convert to bullet points"</td></tr>
+                        <tr><td>More creative</td><td>"Make it more engaging" / "Add a metaphor or story"</td></tr>
+                        <tr><td>Simpler language</td><td>"Simplify this for a 15-year-old" / "Remove technical jargon"</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="key-point">
+                <p><strong>Golden Rule of Iteration:</strong> Don't try to get the perfect output on the first try. It's faster and more effective to start simple, see what Claude gives you, and then refine step by step.</p>
+            </div>
+        </div>
+
+        <!-- Lesson 2: Role-Based Prompting -->
+        <div class="lesson fade-in" id="lesson2">
+            <h2><span class="lesson-number">2</span> Role-Based Prompting (Deep Dive)</h2>
+            <p>Assigning Claude a specific expert role is one of the most powerful techniques. When you say "Act as a [role]", Claude adjusts its knowledge, vocabulary, and approach to match that expert.</p>
+
+            <h3>Common Roles and Their Use Cases</h3>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr><th>Role Prompt</th><th>Use Case</th><th>Example Output Quality</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>"Act as a marketing expert"</td><td>Ad copy, campaigns, brand strategy</td><td>Uses marketing terminology, focuses on conversion</td></tr>
+                        <tr><td>"Act as a university admissions counselor"</td><td>SOPs, application advice, university selection</td><td>Knows admission processes, formal academic tone</td></tr>
+                        <tr><td>"Act as a YouTube scriptwriter"</td><td>Video scripts, hooks, storytelling</td><td>Creates engaging hooks, natural speaking rhythm</td></tr>
+                        <tr><td>"Act as a business consultant"</td><td>Business plans, strategies, analysis</td><td>Data-driven, structured, professional</td></tr>
+                        <tr><td>"Act as a social media manager"</td><td>Posts, captions, hashtags, content calendars</td><td>Engaging, trend-aware, platform-specific</td></tr>
+                        <tr><td>"Act as an English teacher"</td><td>Grammar correction, writing improvement</td><td>Clear explanations, teaches why corrections matter</td></tr>
+                        <tr><td>"Act as a career coach"</td><td>CV writing, interview prep, career planning</td><td>Action-oriented, highlights strengths</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3>Advanced Role Prompting: Combining Roles</h3>
+            <p>You can combine roles for unique perspectives:</p>
+            <div class="prompt-template">
+                <div class="prompt-template-header">
+                    <span>Combined Role Example</span>
+                    <button class="copy-btn">Copy</button>
+                </div>
+                <pre>Act as both a marketing expert AND an education consultant.
+Write a Facebook ad for a study abroad agency that is both
+marketing-effective (uses AIDA formula, strong CTA) and
+educationally accurate (correct information about universities).
+Company: EduPath International
+Service: University admissions in Malaysia
+Target: Students aged 18-25</pre>
+            </div>
+
+            <h3>Role Prompting: Do's and Don'ts</h3>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr><th>Do &#x2705;</th><th>Don't &#x274C;</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Be specific: "Act as a digital marketing expert specializing in education"</td><td>Be vague: "Act as an expert"</td></tr>
+                        <tr><td>Add context: "You have 10 years of experience in..."</td><td>Skip context: Just "Act as a consultant"</td></tr>
+                        <tr><td>Define the audience: "Your client is a small business owner"</td><td>Forget the audience</td></tr>
+                        <tr><td>Specify the output: "Write a 500-word blog post"</td><td>Leave it open-ended: "Write something"</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Lesson 3: Automation Ideas -->
+        <div class="lesson fade-in" id="lesson3">
+            <h2><span class="lesson-number">3</span> Automation Ideas Using Claude</h2>
+            <p>One of the biggest advantages of Claude is the ability to batch-generate content. Instead of creating one piece at a time, you can create a week's worth of content in a single conversation. Here are practical automation ideas:</p>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr><th>Task</th><th>How Claude Helps</th><th>Time Saved</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Daily social media posts</td><td>Generate a week's content in one prompt</td><td>5-6 hours/week</td></tr>
+                        <tr><td>Student email replies</td><td>Create template responses for common questions</td><td>2-3 hours/day</td></tr>
+                        <tr><td>Blog writing</td><td>Generate SEO-friendly articles with outlines</td><td>3-4 hours/article</td></tr>
+                        <tr><td>Course material creation</td><td>Build lesson plans, quizzes, and study guides</td><td>10+ hours/course</td></tr>
+                        <tr><td>Client proposals</td><td>Draft professional proposals from a brief</td><td>2-3 hours/proposal</td></tr>
+                        <tr><td>FAQ generation</td><td>Create comprehensive FAQ sections for websites</td><td>3-4 hours</td></tr>
+                        <tr><td>Meeting summaries</td><td>Paste meeting notes, get structured summaries</td><td>30 min/meeting</td></tr>
+                        <tr><td>Product descriptions</td><td>Generate descriptions for multiple products at once</td><td>1-2 hours/batch</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3>Automation Workflow Example</h3>
+            <p>Here's how you could automate your weekly social media using Claude:</p>
+            <ol>
+                <li><strong>Monday:</strong> Ask Claude to generate 7 days of post ideas based on your content themes</li>
+                <li><strong>Tuesday:</strong> Have Claude write the captions for each post</li>
+                <li><strong>Wednesday:</strong> Ask Claude to create hashtag sets for each post</li>
+                <li><strong>Thursday:</strong> Have Claude write engagement replies for common comments</li>
+                <li><strong>Friday:</strong> Ask Claude to analyze your post ideas and suggest improvements</li>
+            </ol>
+
+            <div class="key-point">
+                <p><strong>Productivity Hack:</strong> Save your best prompts! Create a personal "prompt library" — a document where you keep your most effective prompts organized by category. This way you don't have to rewrite them every time.</p>
+            </div>
+        </div>
+
+        <!-- Lesson 4: Template Pack -->
+        <div class="lesson fade-in" id="lesson4">
+            <h2><span class="lesson-number">4</span> Ready-Made Prompt Template Pack</h2>
+            <p>Here are 8 professionally crafted prompt templates you can use right away. Copy them, customize the [BRACKETS], and start generating content!</p>
+
+            <h3>1. YouTube Script</h3>
+            <div class="prompt-template">
+                <div class="prompt-template-header">
+                    <span>YouTube Script Template</span>
+                    <button class="copy-btn">Copy</button>
+                </div>
+                <pre>Act as a scriptwriter. Create a [X]-minute script about [TOPIC]
+for [AUDIENCE]. Include a compelling hook, clear introduction,
+3-5 main points with examples, and a strong call-to-action.
+Tone: [TONE]. Format: include speaker directions in brackets.</pre>
+            </div>
+
+            <h3>2. Facebook Ad</h3>
+            <div class="prompt-template">
+                <div class="prompt-template-header">
+                    <span>Facebook Ad Template</span>
+                    <button class="copy-btn">Copy</button>
+                </div>
+                <pre>Write a Facebook ad for [COMPANY] promoting [SERVICE].
+Target: [AUDIENCE]. Include:
+- Headline (under 10 words, attention-grabbing)
+- Body text (under 100 words, highlight 3 benefits)
+- Call-to-action button text
+Use the AIDA formula. Tone: [TONE].</pre>
+            </div>
+
+            <h3>3. Statement of Purpose (SOP)</h3>
+            <div class="prompt-template">
+                <div class="prompt-template-header">
+                    <span>SOP Template</span>
+                    <button class="copy-btn">Copy</button>
+                </div>
+                <pre>Write a 500-word Statement of Purpose for [PROGRAM] at [UNIVERSITY].
+Student background: [DETAILS — country, education, experience].
+Structure: personal motivation, academic background, relevant experience,
+why this university, future goals. Tone: professional and sincere.</pre>
+            </div>
+
+            <h3>4. Professional Email</h3>
+            <div class="prompt-template">
+                <div class="prompt-template-header">
+                    <span>Email Template</span>
+                    <button class="copy-btn">Copy</button>
+                </div>
+                <pre>Write a professional reply to a student asking about [TOPIC].
+Tone: helpful and informative. Under 200 words.
+Include: greeting, answer to their question, next steps, and professional closing.
+Sign off as [YOUR NAME/COMPANY].</pre>
+            </div>
+
+            <h3>5. Instagram Captions</h3>
+            <div class="prompt-template">
+                <div class="prompt-template-header">
+                    <span>Instagram Caption Template</span>
+                    <button class="copy-btn">Copy</button>
+                </div>
+                <pre>Write 5 Instagram captions for [BUSINESS]. Style: [TONE].
+Each caption should be under 100 words.
+Include 5-8 relevant hashtags per caption.
+Theme: [TOPIC/CAMPAIGN]. Make them engaging and shareable.</pre>
+            </div>
+
+            <h3>6. Business Idea Generator</h3>
+            <div class="prompt-template">
+                <div class="prompt-template-header">
+                    <span>Business Idea Template</span>
+                    <button class="copy-btn">Copy</button>
+                </div>
+                <pre>Give me 5 business ideas for [NICHE] targeting [AUDIENCE]
+with [BUDGET] budget. For each idea include:
+- Business name suggestion
+- One-line description
+- Target audience
+- 3 revenue streams
+- Estimated startup cost
+- Marketing tagline</pre>
+            </div>
+
+            <h3>7. Blog Post</h3>
+            <div class="prompt-template">
+                <div class="prompt-template-header">
+                    <span>Blog Post Template</span>
+                    <button class="copy-btn">Copy</button>
+                </div>
+                <pre>Write a 600-word SEO blog post about [TOPIC].
+Target keyword: [KEYWORD].
+Include: engaging introduction, 3 subheadings with detailed content,
+practical examples, and a conclusion with call-to-action.
+Tone: informative and friendly. Reading level: general audience.</pre>
+            </div>
+
+            <h3>8. LinkedIn Post</h3>
+            <div class="prompt-template">
+                <div class="prompt-template-header">
+                    <span>LinkedIn Post Template</span>
+                    <button class="copy-btn">Copy</button>
+                </div>
+                <pre>Write a LinkedIn post announcing [NEWS/ACHIEVEMENT/SERVICE LAUNCH].
+Tone: professional yet personable. Under 150 words.
+Structure: hook line, context, key details, call-to-action.
+Include 3-5 relevant hashtags. Make it shareable.</pre>
+            </div>
+        </div>
+
+        <!-- Lesson 5: Real-World Case Studies -->
+        <div class="lesson fade-in" id="lesson5">
+            <h2><span class="lesson-number">5</span> Real-World Case Studies</h2>
+            <p>Let's look at how real businesses and professionals use Claude AI to transform their workflow. These case studies demonstrate the techniques you've learned in action.</p>
+
+            <h3>Case Study 1: Education Consultancy</h3>
+            <div class="practice-task">
+                <h4>EduPath International — Content Marketing</h4>
+                <p><strong>Challenge:</strong> A small education consultancy needed to create daily social media content but couldn't afford a full-time marketing team.</p>
+                <p><strong>Solution:</strong> Using Chain Prompting (Trick 1), they broke their workflow into steps:</p>
+                <ol>
+                    <li>Generated a monthly content calendar in one prompt</li>
+                    <li>Created 30 Facebook posts with captions and hashtags</li>
+                    <li>Wrote 4 blog articles for their website</li>
+                    <li>Drafted email templates for student inquiries</li>
+                </ol>
+                <p><strong>Result:</strong> What used to take 40+ hours per month now takes just 4 hours. Their social media engagement increased by 300% because they could post consistently every day.</p>
+            </div>
+
+            <h3>Case Study 2: Freelance Copywriter</h3>
+            <div class="practice-task">
+                <h4>Sarah, Freelancer — Client Proposals</h4>
+                <p><strong>Challenge:</strong> Writing custom client proposals was taking 3-4 hours each, limiting the number of clients Sarah could take on.</p>
+                <p><strong>Solution:</strong> Using Role-Based Prompting + Constraint Prompting, Sarah created a proposal template system:</p>
+                <ol>
+                    <li>Created a master prompt with "Act as a business development manager"</li>
+                    <li>Set constraints: professional tone, under 500 words, include pricing table</li>
+                    <li>Used Few-Shot Prompting by providing 2 examples of her best proposals</li>
+                </ol>
+                <p><strong>Result:</strong> Proposals now take 30 minutes instead of 4 hours. Sarah doubled her client base and increased revenue by 60%.</p>
+            </div>
+
+            <h3>Case Study 3: University Student</h3>
+            <div class="practice-task">
+                <h4>Raihan, CS Student — Study Abroad Application</h4>
+                <p><strong>Challenge:</strong> Raihan needed to apply to 5 universities in Malaysia but felt overwhelmed by the SOP writing, emails, and research required.</p>
+                <p><strong>Solution:</strong> Using Claude with different techniques:</p>
+                <ol>
+                    <li><strong>Research:</strong> Used Chain Prompting to compare universities, tuition, and requirements</li>
+                    <li><strong>SOP:</strong> Used the SOP template with Iterative Refinement to create and polish his statement</li>
+                    <li><strong>Emails:</strong> Generated personalized emails for each university's admissions office</li>
+                    <li><strong>Interview Prep:</strong> Used Role-Based Prompting to simulate visa interview practice</li>
+                </ol>
+                <p><strong>Result:</strong> Raihan received offers from 3 out of 5 universities and a 50% scholarship. The entire process took 2 days instead of 2 weeks.</p>
+            </div>
+        </div>
+
+        <!-- Lesson 6: What's Next? Resources & Continued Learning -->
+        <div class="lesson fade-in" id="lesson6">
+            <h2><span class="lesson-number">6</span> What's Next? Resources & Continued Learning</h2>
+            <p>Congratulations on making it to the end of the course content! Here's how to keep growing your AI skills after completing this course.</p>
+
+            <h3>Recommended Resources</h3>
+            <div class="resources-list">
+                <div class="resource-card">
+                    <div class="resource-icon">&#x1F310;</div>
+                    <div>
+                        <h4>Claude AI Official Website</h4>
+                        <p>Access Claude at claude.ai — create your free account and start practicing everything you've learned.</p>
+                    </div>
+                </div>
+                <div class="resource-card">
+                    <div class="resource-icon">&#x1F4D6;</div>
+                    <div>
+                        <h4>Anthropic's Prompt Engineering Guide</h4>
+                        <p>Official documentation with advanced techniques, best practices, and tips from the Claude team.</p>
+                    </div>
+                </div>
+                <div class="resource-card">
+                    <div class="resource-icon">&#x1F4F1;</div>
+                    <div>
+                        <h4>Claude Mobile App</h4>
+                        <p>Download the Claude app on iOS or Android for on-the-go AI assistance.</p>
+                    </div>
+                </div>
+                <div class="resource-card">
+                    <div class="resource-icon">&#x1F4AC;</div>
+                    <div>
+                        <h4>AI Communities</h4>
+                        <p>Join Reddit's r/ClaudeAI and other online communities to share prompts, learn from others, and stay updated.</p>
+                    </div>
+                </div>
+                <div class="resource-card">
+                    <div class="resource-icon">&#x1F3AF;</div>
+                    <div>
+                        <h4>Daily Practice Challenge</h4>
+                        <p>Use Claude for at least one real task every day for 30 days. Your prompt skills will improve dramatically.</p>
+                    </div>
+                </div>
+                <div class="resource-card">
+                    <div class="resource-icon">&#x1F4DD;</div>
+                    <div>
+                        <h4>Build Your Prompt Library</h4>
+                        <p>Save your best prompts in a document organized by category. Reuse and refine them over time.</p>
+                    </div>
+                </div>
+            </div>
+
+            <h3>Skills to Explore Next</h3>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr><th>Skill</th><th>Description</th><th>Who It's For</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>AI-Powered SEO</td><td>Use Claude to optimize website content for search engines</td><td>Bloggers, marketers</td></tr>
+                        <tr><td>AI for Customer Service</td><td>Build FAQ systems and response templates with AI</td><td>Business owners</td></tr>
+                        <tr><td>AI + Spreadsheets</td><td>Use Claude to create formulas, analyze data, and automate reports</td><td>Professionals, students</td></tr>
+                        <tr><td>AI for Coding</td><td>Use Claude to write, debug, and explain code in any language</td><td>Developers, learners</td></tr>
+                        <tr><td>AI Content Strategy</td><td>Plan entire content calendars and brand voices with AI</td><td>Content creators</td></tr>
+                        <tr><td>AI for Research</td><td>Summarize papers, compare sources, and generate literature reviews</td><td>Students, researchers</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="key-point">
+                <p><strong>Final Advice:</strong> The best way to master AI is to USE IT every day. Start with small tasks — rewrite an email, generate a social media post, summarize an article. As you get comfortable, tackle bigger projects. Within a month, you'll be amazed at how much more productive you've become!</p>
+            </div>
+        </div>
+
+        <!-- Practice Task -->
+        <div class="practice-section fade-in" id="practice">
+            <h3>&#x1F4DD; Practice Task (Complete Campaign) — Day 3</h3>
+            <p style="color: var(--text-secondary); margin-bottom: 20px;">
+                Create a full marketing campaign for a company called <strong>"DreamPath Education"</strong> using Claude. Use the templates and techniques you've learned across all 3 days!
+            </p>
+            <div class="practice-task">
+                <h4>1. Company tagline (3 options)</h4>
+                <p>Use iterative refinement — generate taglines, then ask Claude to make them shorter, more emotional, etc.</p>
+            </div>
+            <div class="practice-task">
+                <h4>2. One Facebook ad copy</h4>
+                <p>Use the AIDA formula and the Facebook Ad template from the Template Pack.</p>
+            </div>
+            <div class="practice-task">
+                <h4>3. One YouTube video script (2 minutes)</h4>
+                <p>Must include hook, introduction, 3 main points, and CTA. Use role-based prompting.</p>
+            </div>
+            <div class="practice-task">
+                <h4>4. One email template for student inquiries</h4>
+                <p>Professional reply to a student asking about university options in Malaysia.</p>
+            </div>
+            <div class="practice-task">
+                <h4>5. 5 Instagram captions</h4>
+                <p>Each with hashtags. Use few-shot prompting by providing example captions first.</p>
+            </div>
+        </div>
+
+        <!-- Final Exam CTA -->
+        <div class="exam-section fade-in" style="text-align: center;">
+            <h2 style="justify-content: center; margin-bottom: 16px;">&#x1F3AF; Ready for the Final Exam?</h2>
+            <p style="color: var(--text-secondary); margin-bottom: 16px; font-size: 1.1rem;">
+                You have completed all 3 days of course material. Now it's time to put everything you've learned to the test!
+            </p>
+            <p style="color: var(--text-secondary); margin-bottom: 32px;">
+                The Final Exam covers everything from Day 1, Day 2, and Day 3 — prompt writing, content creation, and real-world applications.
+            </p>
+            <p style="color: var(--text-muted); margin-bottom: 8px;">Total Marks: 50 | Duration: 60 Minutes | 3 Sections</p>
+            <a href="final-exam.html" class="btn btn-primary btn-lg">Start Final Exam &rarr;</a>
+        </div>
+
+        <!-- Navigation -->
+        <div class="day-navigation">
+            <a href="day2.html">&larr; Previous: Day 2</a>
+            <a href="final-exam.html">Final Exam &rarr;</a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Claude AI Mastery in 3 Days. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
